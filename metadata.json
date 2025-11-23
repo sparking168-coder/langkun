@@ -1,0 +1,7 @@
+{
+  "name": "Copy of RestRoam - Autonomous Restroom Service",
+  "description": "A comprehensive solution for on-demand autonomous restrooms. Includes a consumer-facing hailing app and a founder's dashboard for business planning and vehicle design generation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
